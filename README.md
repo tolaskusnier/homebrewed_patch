@@ -4,3 +4,4 @@ put the lua file in C:\...\Steam\steamapps\common\GarrysMod\garrysmod\lua\autoru
 it is automatic and does not need further input.
 
 fixes NPC ragdoll snagging and player models unable to be interacted with the physgun.
+Should not conflict with any death addons (e.g RagBlood, EDA, TLOU Death Cam, etc.), hopefully.
