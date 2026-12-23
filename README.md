@@ -2,3 +2,5 @@ IMPORTANT: This addon was made with some help from Gemini, though its correction
 
 put the lua file in C:\...\Steam\steamapps\common\GarrysMod\garrysmod\lua\autorun 
 it is automatic and does not need further input.
+
+fixes NPC ragdoll snagging and player models unable to be interacted with the physgun.
