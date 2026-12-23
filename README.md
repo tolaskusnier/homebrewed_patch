@@ -1,0 +1,4 @@
+IMPORTANT: This addon was made with some help from Gemini, though its corrections have been double checked by the guy who wrote this repository.
+
+put the lua file in C:\...\Steam\steamapps\common\GarrysMod\garrysmod\lua\autorun 
+it is automatic and does not need further input.
